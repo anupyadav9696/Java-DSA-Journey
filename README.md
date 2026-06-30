@@ -11,4 +11,12 @@ I'm solving Java and DSA questions every day.
 - Largest Number
 
 Total Questions Solved: 5
-Language: Java
+
+### ✅ Day 2 
+
+- Armstrong Number 
+- Fibonacci Series 
+- Palindrome String 
+- Rupee to Dollar Converter 
+
+Total Questions Solved: 4
